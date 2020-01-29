@@ -19,3 +19,15 @@ In this project,Communicate with slack tool with ./bin/deploy.sh
 
 - describe the points of creating issue with detail including estimate(SP)
 - describe the type of creating Pull Request
+
+**.storybook/config.js**
+Storybook is a user interface development environment and playground for UI components. The tool enables developers to create components independently and showcase components interactively in an isolated development environment.
+
+Storybook runs outside of the main app so users can develop UI components in isolation without worrying about app specific dependencies and requirements.
+
+**bin/deploy.sh**
+
+describe the about of deploy url which is occuring in slack app.
+
+**bin/slack_deployed.sh**
+- communicate with slack app and describe the text which can see in #alte-meister-notify channel
