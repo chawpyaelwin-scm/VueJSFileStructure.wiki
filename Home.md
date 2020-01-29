@@ -11,3 +11,11 @@ Communicate build statuses with the tools your teams already use such as Slack, 
 
 In this project,Communicate with slack tool with ./bin/deploy.sh
 
+**.github/ISSUE_TEMPLATE/default.md**
+
+- describe the type of creating issue 
+
+**.github/ISSUE_TEMPLATE/detailed.md**
+
+- describe the points of creating issue with detail including estimate(SP)
+- describe the type of creating Pull Request
