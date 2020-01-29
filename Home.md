@@ -31,3 +31,13 @@ describe the about of deploy url which is occuring in slack app.
 
 **bin/slack_deployed.sh**
 - communicate with slack app and describe the text which can see in #alte-meister-notify channel
+
+**dist/fonts**
+
+
+**dist/img/icons**
+
+-vue icon
+**adapters\graphQL.adapter.js**
+- connect with API graphql endpoint
+- 
