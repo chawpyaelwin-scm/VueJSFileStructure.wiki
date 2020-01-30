@@ -1,6 +1,9 @@
-## **We must know the era of Japan**
+## **For Step6 DateOfDeath ,we must know the era of Japan**
+
+
 ![Step6DateofDeadth](https://camo.githubusercontent.com/03ad653010fdf180c176ce3e0543235afda79a04/68747470733a2f2f696d616765732e7a656e68756275736572636f6e74656e742e636f6d2f3563353362636231303936663930363030666362626139392f65343964376538652d376133312d343663382d396637312d643265393134383637366537)
 
+## I descirbed the three type of era which is relating the above of picture.
 ### **昭和(showa) = from 25 December 1926 to 7 January 1989.**
 
    昭和1年 = 1926 (1926 December 25 to 1926 December 31) (first showa) 
@@ -14,7 +17,7 @@
    昭和64年 = 1989 (1989 January 1 to 1989 January 7) (last showa)
 
 
-### **平成(heisei) = from 8 January 1989 to 30 April 2019..**
+### **平成(heisei) = from 8 January 1989 to 30 April 2019.**
 
    平成1年 = 1989 (1989 January 8 to 1989 December 31) (first heisei) 
 
@@ -27,7 +30,7 @@
    平成31年 = 2019(2019 January 1 to 2019 April 30) (last heisei)
 
 
-### **令和(reiwa) = from 1 May 2019 to 2048..**
+### **令和(reiwa) = from 1 May 2019 to 2048.**
 
    令和1年 = 2019(2019 May 1 to 2019 December 31) (first reiwa) 
 
