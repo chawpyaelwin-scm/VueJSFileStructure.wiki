@@ -38,6 +38,8 @@ describe the about of deploy url which is occuring in slack app.
 **dist/img/icons**
 
 -vue icon
-**adapters\graphQL.adapter.js**
-- connect with API graphql endpoint
-- 
+**adapters**
+- connect with API graphql endpoint,query and mutation
+**assets**
+- set the images which is use in project
+**components**
