@@ -43,15 +43,17 @@ describe the about of deploy url which is occuring in slack app.
 **assets**
 - set the images which is use in project
 **components**
-- create the vue file
+- create the vue component file
 **entities**
-
+- conver the data to json 
 **services**
-- connect with API 
+- connect with API,sending data to API and getting response from API
 
 **stores**
+- create Vuex store (State,Getters,Mutations and Actions)
 
 **usecases**
+- create functions which get the prameters from vue components and go to the service file
 **views**
 admin
 create vue file for admin
@@ -66,6 +68,7 @@ In main.js, we're bringing in Vue and rendering the App to our app div in index.
 registerServiceWorker.js
 
 router.js
+create routes using vue router 
 stories
 tests
 .env
