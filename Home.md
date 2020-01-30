@@ -43,3 +43,39 @@ describe the about of deploy url which is occuring in slack app.
 **assets**
 - set the images which is use in project
 **components**
+- create the vue file
+**entities**
+
+**services**
+- connect with API 
+
+**stores**
+
+**usecases**
+**views**
+admin
+create vue file for admin
+**App.vue**
+This is typically the root of your application defined in Vue Component file format. 
+It's usually something that defines the template for your page:
+Using double brackets, we'll render message in app. In the <script> tag,
+ we'll link the data and the DOM. We create a new Vue
+and the message property on data will
+**main.js**
+In main.js, we're bringing in Vue and rendering the App to our app div in index.html.
+registerServiceWorker.js
+
+router.js
+stories
+tests
+.env
+.env.development
+.env.local.development
+.env.production
+.env.staging
+.gitignore
+
+
+index.html
+We can just create a basic HTML file and add a link to a Vue CDN in the head,
+and create a <div> with an id of app.
