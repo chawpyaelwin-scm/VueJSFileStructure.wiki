@@ -40,7 +40,7 @@
 
   *  ( from  令和4年 to 令和29年 ) = ( January 1 to December 31 )
 
-  *  令和30年 = 2048(2048 January to 2048) (last reiwa)
+  *  令和30年 = 2048(2048 January to 2048 ~) (last reiwa)
 
 
 **If you want to know more than => You can learn in https://www.globalsecurity.org/military/world/japan/year.htm**
