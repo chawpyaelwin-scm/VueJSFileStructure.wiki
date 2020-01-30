@@ -43,4 +43,4 @@
   *  令和30年 = 2048(2048 January to 2048 ~) (last reiwa)
 
 
-**If you want to know more than => You can learn in https://www.globalsecurity.org/military/world/japan/year.htm**
+**If you want to know more than, you can learn in https://www.globalsecurity.org/military/world/japan/year.htm**
