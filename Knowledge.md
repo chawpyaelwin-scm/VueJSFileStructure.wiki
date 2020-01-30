@@ -1,9 +1,9 @@
-## **For Step6 DateOfDeath ,we must know the era of Japan**
+## **For Step6 DateOfDeath ,About the era of Japan**
 
 
 ![Step6DateofDeadth](https://camo.githubusercontent.com/03ad653010fdf180c176ce3e0543235afda79a04/68747470733a2f2f696d616765732e7a656e68756275736572636f6e74656e742e636f6d2f3563353362636231303936663930363030666362626139392f65343964376538652d376133312d343663382d396637312d643265393134383637366537)
 
-## I descirbed three type of era which is relating the above of picture.
+### **I want to descirbe three type of era which is relating the above of picture.**
 ### **1.昭和(showa) = from 25 December 1926 to 7 January 1989.**
 
   *  昭和1年 = 1926 (1926 December 25 to 1926 December 31) (first showa) 
