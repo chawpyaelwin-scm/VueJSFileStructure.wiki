@@ -1,8 +1,21 @@
-In alte-meister-front,we prevent the google translate
+In alte-meister-front,
+
+ to prevent the text typing and to set type number and Japan Font only => we use event.keycode
+
+     ```isNumber: function(e, filterCondition) {
+         if (e.keyCode < 48 || e.keyCode > 57) {
+         e.preventDefault();
+        } else {
+         return true;
+        }
+        this.search(filterCondition);
+      },```
+
+
 
  * to prevent the google auto translate, setted **value ="notranslate"** in index.html file
 
-```<!DOCTYPE html>
+  ```<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
@@ -20,4 +33,6 @@ In alte-meister-front,we prevent the google translate
     <div id="app"></div>
     <!-- built files will be auto injected -->
   </body>
-</html>```
+   </html>```
+
+
