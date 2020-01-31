@@ -1,6 +1,6 @@
-In alte-meister-front,
-
- to prevent the text typing and to set type number and Japan Font only => we use event.keycode
+In alte-meister-front,      
+   
+ * to prevent the text typing and to set type number and Japan Font only => we use event.keycode
 
      ```isNumber: function(e, filterCondition) {
          if (e.keyCode < 48 || e.keyCode > 57) {
@@ -33,6 +33,31 @@ In alte-meister-front,
     <div id="app"></div>
     <!-- built files will be auto injected -->
   </body>
-   </html>```
+  </html>
+```
 
 
+* to print the page,
+
+     we use **window.print** and for print page design we use media print 
+    
+    ```@media print {
+  * {
+    -webkit-print-color-adjust: exact !important; /*Chrome, Safari */
+    color-adjust: exact !important; /*Firefox*/
+  }
+  @page {
+    size: portrait;
+    margin-top: 20mm;
+    margin-bottom: 20mm;
+    margin-left: -40mm;
+    margin-right: 0;
+  }
+  @page :first {
+    size: portrait;
+    margin-top: 8mm;
+    margin-bottom: 20mm;
+    margin-left: -40mm;
+    margin-right: 0;
+  }}```
+   
