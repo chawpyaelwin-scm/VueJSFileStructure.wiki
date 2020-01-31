@@ -47,7 +47,7 @@ describe the about of deploy url which is occuring in slack app.
 - create the vue component file
 
 **entities**
-- conver the data to json 
+- convert the data to json 
 
 **services**
 - connect with API,sending data to API and getting response from API
