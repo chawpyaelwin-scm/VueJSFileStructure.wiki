@@ -22,7 +22,6 @@ In this project,Communicate with slack tool with ./bin/deploy.sh
 
 **.storybook/config.js**
 Storybook is a user interface development environment and playground for UI components. The tool enables developers to create components independently and showcase components interactively in an isolated development environment.
-
 Storybook runs outside of the main app so users can develop UI components in isolation without worrying about app specific dependencies and requirements.
 
 **bin/deploy.sh**
@@ -54,31 +53,34 @@ describe the about of deploy url which is occuring in slack app.
 
 **usecases**
 - create functions which get the prameters from vue components and go to the service file
+
 **views**
-admin
-create vue file for admin
+- admin
+- create vue file for admin
+
 **App.vue**
 This is typically the root of your application defined in Vue Component file format. 
 It's usually something that defines the template for your page:
 Using double brackets, we'll render message in app. In the <script> tag,
- we'll link the data and the DOM. We create a new Vue
-and the message property on data will
+ we'll link the data and the DOM. We create a new Vue.
+
 **main.js**
 In main.js, we're bringing in Vue and rendering the App to our app div in index.html.
 registerServiceWorker.js
 
-router.js
+**router.js**
 create routes using vue router 
-stories
-tests
-.env
-.env.development
-.env.local.development
-.env.production
-.env.staging
-.gitignore
+
+**stories**
+**tests**
+**.env**
+**.env.development**
+**.env.local.development**
+**.env.production**
+**.env.staging**
+**.gitignore**
 
 
-index.html
+**index.html**
 We can just create a basic HTML file and add a link to a Vue CDN in the head,
 and create a <div> with an id of app.
