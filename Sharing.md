@@ -2,14 +2,15 @@ In alte-meister-front,
    
  * to prevent the text typing and to set type number and Japan Font only => we use event.keycode
 
-     ```isNumber: function(e, filterCondition) {
+     ```
+         isNumber: function(e, filterCondition) {
          if (e.keyCode < 48 || e.keyCode > 57) {
-         e.preventDefault();
-        } else {
+          e.preventDefault();
+         } else {
          return true;
-        }
-        this.search(filterCondition);
-      },```
+         }
+         this.search(filterCondition);
+         }
 
 
 
@@ -59,5 +60,5 @@ In alte-meister-front,
     margin-bottom: 20mm;
     margin-left: -40mm;
     margin-right: 0;
-  }}```
+  }}
    
