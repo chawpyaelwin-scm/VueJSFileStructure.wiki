@@ -35,16 +35,20 @@ describe the about of deploy url which is occuring in slack app.
 
 
 **dist/img/icons**
-
 -vue icon
+
 **adapters**
 - connect with API graphql endpoint,query and mutation
+
 **assets**
 - set the images which is use in project
+
 **components**
 - create the vue component file
+
 **entities**
 - conver the data to json 
+
 **services**
 - connect with API,sending data to API and getting response from API
 
